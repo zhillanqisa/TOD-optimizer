@@ -1,12 +1,4 @@
----
-title: TOD Optimizer
-emoji: 🚇
-colorFrom: green
-colorTo: yellow
-sdk: docker
-app_port: 8000
-pinned: false
----
+
 
 # TOD Optimizer
 
