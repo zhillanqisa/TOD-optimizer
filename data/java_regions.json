@@ -1,0 +1,751 @@
+{
+  "generated": "2026-06-30",
+  "provinces": [
+    "DKI Jakarta",
+    "Banten",
+    "Jawa Barat",
+    "Jawa Tengah",
+    "DI Yogyakarta",
+    "Jawa Timur"
+  ],
+  "regions": [
+    {
+      "province": "DKI Jakarta",
+      "name": "Kabupaten Kepulauan Seribu",
+      "lat": -5.62129,
+      "lng": 106.62036
+    },
+    {
+      "province": "DKI Jakarta",
+      "name": "Kota Jakarta Barat",
+      "lat": -6.16153,
+      "lng": 106.75705
+    },
+    {
+      "province": "DKI Jakarta",
+      "name": "Kota Jakarta Pusat",
+      "lat": -6.18231,
+      "lng": 106.83694
+    },
+    {
+      "province": "DKI Jakarta",
+      "name": "Kota Jakarta Selatan",
+      "lat": -6.28386,
+      "lng": 106.80221
+    },
+    {
+      "province": "DKI Jakarta",
+      "name": "Kota Jakarta Timur",
+      "lat": -6.2629,
+      "lng": 106.90616
+    },
+    {
+      "province": "DKI Jakarta",
+      "name": "Kota Jakarta Utara",
+      "lat": -6.1286,
+      "lng": 106.84255
+    },
+    {
+      "province": "Banten",
+      "name": "Kabupaten Lebak",
+      "lat": -6.64384,
+      "lng": 106.19467
+    },
+    {
+      "province": "Banten",
+      "name": "Kabupaten Pandeglang",
+      "lat": -6.61833,
+      "lng": 105.63959
+    },
+    {
+      "province": "Banten",
+      "name": "Kabupaten Serang",
+      "lat": -6.07169,
+      "lng": 106.11853
+    },
+    {
+      "province": "Banten",
+      "name": "Kabupaten Tangerang",
+      "lat": -6.18021,
+      "lng": 106.53297
+    },
+    {
+      "province": "Banten",
+      "name": "Kota Cilegon",
+      "lat": -5.97772,
+      "lng": 106.00469
+    },
+    {
+      "province": "Banten",
+      "name": "Kota Serang",
+      "lat": -6.11739,
+      "lng": 106.15962
+    },
+    {
+      "province": "Banten",
+      "name": "Kota Tangerang",
+      "lat": -6.17745,
+      "lng": 106.65005
+    },
+    {
+      "province": "Banten",
+      "name": "Kota Tangerang Selatan",
+      "lat": -6.29561,
+      "lng": 106.70832
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Bandung",
+      "lat": -7.0613,
+      "lng": 107.59473
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Bandung Barat",
+      "lat": -6.89785,
+      "lng": 107.46405
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Bekasi",
+      "lat": -6.20307,
+      "lng": 107.1327
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Bogor",
+      "lat": -6.54538,
+      "lng": 106.8145
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Ciamis",
+      "lat": -7.31314,
+      "lng": 108.44524
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Cianjur",
+      "lat": -7.05399,
+      "lng": 107.13044
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Cirebon",
+      "lat": -6.76119,
+      "lng": 108.5858
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Garut",
+      "lat": -7.34288,
+      "lng": 107.77832
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Indramayu",
+      "lat": -6.44184,
+      "lng": 108.19723
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Karawang",
+      "lat": -6.26491,
+      "lng": 107.36423
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Kuningan",
+      "lat": -6.98698,
+      "lng": 108.5869
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Majalengka",
+      "lat": -6.80719,
+      "lng": 108.22501
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Pangandaran",
+      "lat": -7.64082,
+      "lng": 108.55716
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Purwakarta",
+      "lat": -6.59137,
+      "lng": 107.4101
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Subang",
+      "lat": -6.49839,
+      "lng": 107.72578
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Sukabumi",
+      "lat": -7.0764,
+      "lng": 106.71727
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Sumedang",
+      "lat": -6.8098,
+      "lng": 107.98043
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Tangerang",
+      "lat": -6.18021,
+      "lng": 106.53297
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kabupaten Tasikmalaya",
+      "lat": -7.42719,
+      "lng": 108.17353
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Bandung",
+      "lat": -6.9033,
+      "lng": 107.64244
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Banjar",
+      "lat": -7.38827,
+      "lng": 108.56717
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Bekasi",
+      "lat": -6.28519,
+      "lng": 106.9701
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Bogor",
+      "lat": -6.59782,
+      "lng": 106.7917
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Cimahi",
+      "lat": -6.88011,
+      "lng": 107.54322
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Cirebon",
+      "lat": -6.74369,
+      "lng": 108.55461
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Depok",
+      "lat": -6.38825,
+      "lng": 106.81779
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Sukabumi",
+      "lat": -6.93567,
+      "lng": 106.91592
+    },
+    {
+      "province": "Jawa Barat",
+      "name": "Kota Tasikmalaya",
+      "lat": -7.35991,
+      "lng": 108.23096
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Banjarnegara",
+      "lat": -7.35596,
+      "lng": 109.63957
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Banyumas",
+      "lat": -7.45509,
+      "lng": 109.16857
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Blora",
+      "lat": -7.11055,
+      "lng": 111.36821
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Boyolali",
+      "lat": -7.38709,
+      "lng": 110.61835
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Brebes",
+      "lat": -7.05202,
+      "lng": 108.93423
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Cilacap",
+      "lat": -7.46167,
+      "lng": 108.97568
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Cirebon",
+      "lat": -6.76119,
+      "lng": 108.5858
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Demak",
+      "lat": -6.9229,
+      "lng": 110.65127
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Grobogan",
+      "lat": -7.09631,
+      "lng": 110.8942
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Jepara",
+      "lat": -6.26088,
+      "lng": 110.57005
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Karanganyar",
+      "lat": -7.6196,
+      "lng": 110.95143
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Kebumen",
+      "lat": -7.64399,
+      "lng": 109.60932
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Kendal",
+      "lat": -7.01906,
+      "lng": 110.16061
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Klaten",
+      "lat": -7.67323,
+      "lng": 110.62292
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Kudus",
+      "lat": -6.79765,
+      "lng": 110.86817
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Magelang",
+      "lat": -7.51361,
+      "lng": 110.24483
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Pati",
+      "lat": -6.70709,
+      "lng": 111.03706
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Pekalongan",
+      "lat": -7.04189,
+      "lng": 109.64107
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Pemalang",
+      "lat": -7.0111,
+      "lng": 109.39239
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Purbalingga",
+      "lat": -7.32734,
+      "lng": 109.40409
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Purworejo",
+      "lat": -7.70732,
+      "lng": 109.96975
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Rembang",
+      "lat": -6.76985,
+      "lng": 111.46229
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Semarang",
+      "lat": -7.28763,
+      "lng": 110.45661
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Sragen",
+      "lat": -7.39228,
+      "lng": 110.96214
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Sukoharjo",
+      "lat": -7.68151,
+      "lng": 110.83143
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Tegal",
+      "lat": -7.05644,
+      "lng": 109.15127
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Temanggung",
+      "lat": -7.2399,
+      "lng": 110.13152
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Wonogiri",
+      "lat": -7.96203,
+      "lng": 111.03747
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kabupaten Wonosobo",
+      "lat": -7.3998,
+      "lng": 109.90568
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Batang",
+      "lat": -7.0323,
+      "lng": 109.86338
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Magelang",
+      "lat": -7.47262,
+      "lng": 110.21976
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Ngawi",
+      "lat": -7.43249,
+      "lng": 111.39483
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Pekalongan",
+      "lat": -6.89413,
+      "lng": 109.67835
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Salatiga",
+      "lat": -7.33739,
+      "lng": 110.50199
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Semarang",
+      "lat": -7.02132,
+      "lng": 110.38809
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Surakarta",
+      "lat": -7.55922,
+      "lng": 110.81902
+    },
+    {
+      "province": "Jawa Tengah",
+      "name": "Kota Tegal",
+      "lat": -6.86975,
+      "lng": 109.11848
+    },
+    {
+      "province": "DI Yogyakarta",
+      "name": "Kabupaten Bantul",
+      "lat": -7.89809,
+      "lng": 110.36258
+    },
+    {
+      "province": "DI Yogyakarta",
+      "name": "Kabupaten Gunungkidul",
+      "lat": -7.99314,
+      "lng": 110.58463
+    },
+    {
+      "province": "DI Yogyakarta",
+      "name": "Kabupaten Kulonprogo",
+      "lat": -7.81242,
+      "lng": 110.13882
+    },
+    {
+      "province": "DI Yogyakarta",
+      "name": "Kabupaten Sleman",
+      "lat": -7.68943,
+      "lng": 110.38289
+    },
+    {
+      "province": "DI Yogyakarta",
+      "name": "Kota Yogyakarta",
+      "lat": -7.80333,
+      "lng": 110.37553
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Bangkalan",
+      "lat": -7.04636,
+      "lng": 112.91009
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Banyuwangi",
+      "lat": -8.33254,
+      "lng": 114.2213
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Blitar",
+      "lat": -8.13159,
+      "lng": 112.21735
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Blora",
+      "lat": -7.11055,
+      "lng": 111.36821
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Bojonegoro",
+      "lat": -7.22784,
+      "lng": 111.7947
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Bondowoso",
+      "lat": -7.94516,
+      "lng": 113.93603
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Gresik",
+      "lat": -6.56197,
+      "lng": 112.57244
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Jember",
+      "lat": -8.26336,
+      "lng": 113.65383
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Jombang",
+      "lat": -7.56148,
+      "lng": 112.25923
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Kediri",
+      "lat": -7.80259,
+      "lng": 112.10962
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Lamongan",
+      "lat": -7.12293,
+      "lng": 112.31247
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Lumajang",
+      "lat": -8.12357,
+      "lng": 113.14017
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Madiun",
+      "lat": -7.61182,
+      "lng": 111.64868
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Magetan",
+      "lat": -7.65425,
+      "lng": 111.34756
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Malang",
+      "lat": -8.11252,
+      "lng": 112.62194
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Mojokerto",
+      "lat": -7.54112,
+      "lng": 112.50179
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Nganjuk",
+      "lat": -7.61514,
+      "lng": 111.94754
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Pacitan",
+      "lat": -8.10171,
+      "lng": 111.16262
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Pamekasan",
+      "lat": -7.07078,
+      "lng": 113.5033
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Pasuruan",
+      "lat": -7.75056,
+      "lng": 112.83773
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Ponorogo",
+      "lat": -7.97123,
+      "lng": 111.52942
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Probolinggo",
+      "lat": -7.85196,
+      "lng": 113.28566
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Sampang",
+      "lat": -7.10061,
+      "lng": 113.26183
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Sidoarjo",
+      "lat": -7.45416,
+      "lng": 112.67005
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Situbondo",
+      "lat": -7.79861,
+      "lng": 114.01988
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Sumenep",
+      "lat": -6.14743,
+      "lng": 114.92457
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Trenggalek",
+      "lat": -8.14751,
+      "lng": 111.61952
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Tuban",
+      "lat": -6.95961,
+      "lng": 111.8962
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kabupaten Tulungagung",
+      "lat": -8.07292,
+      "lng": 111.91666
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Batu",
+      "lat": -7.83247,
+      "lng": 112.53446
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Blitar",
+      "lat": -8.09628,
+      "lng": 112.16598
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Kediri",
+      "lat": -7.82387,
+      "lng": 112.01842
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Madiun",
+      "lat": -7.62988,
+      "lng": 111.5326
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Malang",
+      "lat": -7.98123,
+      "lng": 112.63182
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Mojokerto",
+      "lat": -7.4711,
+      "lng": 112.43729
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Ngawi",
+      "lat": -7.43249,
+      "lng": 111.39483
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Pasuruan",
+      "lat": -7.65105,
+      "lng": 112.91051
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Probolinggo",
+      "lat": -7.77396,
+      "lng": 113.20318
+    },
+    {
+      "province": "Jawa Timur",
+      "name": "Kota Surabaya",
+      "lat": -7.26784,
+      "lng": 112.71912
+    }
+  ]
+}

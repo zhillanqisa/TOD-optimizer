@@ -1,0 +1,9 @@
+# Render.com Blueprint — deploys the combined app from the Dockerfile.
+# Push this repo to GitHub, then in Render: New > Blueprint > pick the repo.
+services:
+  - type: web
+    name: tod-optimizer
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health

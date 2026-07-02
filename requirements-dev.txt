@@ -1,0 +1,4 @@
+# Development/test dependencies (not needed to run the app in production).
+# Install with: venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+# Run tests with: venv\Scripts\python.exe -m pytest
+pytest==9.1.1

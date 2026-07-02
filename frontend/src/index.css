@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "@fontsource/urbanist/400.css";
+@import "@fontsource/urbanist/600.css";
+@import "@fontsource/urbanist/700.css";
+@import "@fontsource/urbanist/800.css";
+@import "@fontsource/urbanist/900.css";
+@import "@fontsource/epilogue/400.css";
+@import "@fontsource/epilogue/500.css";
+@import "@fontsource/epilogue/600.css";
+
+@theme inline {
+  --font-sans: "Epilogue", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Urbanist", "Epilogue", ui-sans-serif, system-ui, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-elevated: var(--elevated);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-destructive: var(--destructive);
+
+  --color-gold: var(--gold);
+  --color-gold-soft: var(--gold-soft);
+  --color-cream: var(--cream);
+
+  --color-grade-a: var(--grade-a);
+  --color-grade-b: var(--grade-b);
+  --color-grade-c: var(--grade-c);
+  --color-grade-d: var(--grade-d);
+  --color-grade-f: var(--grade-f);
+
+  --color-cat-commercial: var(--cat-commercial);
+  --color-cat-residential: var(--cat-residential);
+  --color-cat-green: var(--cat-green);
+  --color-cat-other: var(--cat-other);
+
+  --color-cat-school: var(--cat-school);
+  --color-cat-healthcare: var(--cat-healthcare);
+  --color-cat-food: var(--cat-food);
+  --color-cat-park: var(--cat-park);
+}
+
+:root {
+  --background: oklch(0.19 0.04 165);
+  --foreground: oklch(0.96 0.02 90);
+  --panel: oklch(0.24 0.05 165);
+  --elevated: oklch(0.29 0.055 165);
+  --primary: oklch(0.78 0.14 85);
+  --primary-foreground: oklch(0.18 0.04 165);
+  --secondary: oklch(0.32 0.06 165);
+  --muted: oklch(0.29 0.045 165);
+  --muted-foreground: oklch(0.78 0.03 100);
+  --accent: oklch(0.55 0.13 165);
+  --destructive: oklch(0.62 0.22 25);
+  --border: oklch(0.34 0.05 165);
+  --input: oklch(0.28 0.045 165);
+  --ring: oklch(0.78 0.14 85);
+  --gold: oklch(0.78 0.14 85);
+  --gold-soft: oklch(0.86 0.11 90);
+  --cream: oklch(0.96 0.03 90);
+  --grade-a: oklch(0.78 0.18 145);
+  --grade-b: oklch(0.82 0.17 130);
+  --grade-c: oklch(0.85 0.16 95);
+  --grade-d: oklch(0.78 0.17 55);
+  --grade-f: oklch(0.66 0.22 25);
+  --cat-commercial: oklch(0.78 0.14 85);
+  --cat-residential: oklch(0.7 0.12 210);
+  --cat-green: oklch(0.72 0.15 155);
+  --cat-other: oklch(0.55 0.02 165);
+  --cat-school: oklch(0.78 0.14 85);
+  --cat-healthcare: oklch(0.7 0.2 15);
+  --cat-food: oklch(0.82 0.16 90);
+  --cat-park: oklch(0.72 0.15 155);
+}
+
+html, body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.015em; }
+
+.tod-canvas {
+  background:
+    radial-gradient(1200px 600px at 85% -10%, color-mix(in oklab, var(--gold) 18%, transparent), transparent 60%),
+    radial-gradient(900px 500px at -10% 20%, color-mix(in oklab, var(--accent) 30%, transparent), transparent 55%),
+    linear-gradient(180deg, var(--background), color-mix(in oklab, var(--background) 92%, black));
+}
+.tod-hairline { background-image: linear-gradient(90deg, transparent, var(--gold) 20%, var(--gold) 80%, transparent); }
+.tod-panel {
+  background: linear-gradient(180deg, color-mix(in oklab, var(--panel) 96%, white 4%), var(--panel));
+  border: 1px solid var(--border);
+  box-shadow: 0 1px 0 color-mix(in oklab, white 6%, transparent) inset, 0 20px 40px -24px rgba(0,0,0,0.55);
+}
+.tod-eyebrow {
+  font-family: var(--font-display); font-weight: 700; font-size: 0.68rem;
+  letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold);
+}
+
+.leaflet-container { background: oklch(0.24 0.05 165); font-family: inherit; }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip {
+  background: var(--panel); color: var(--foreground);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.5); border: 1px solid var(--border);
+}
+.leaflet-control-zoom a {
+  background: var(--panel) !important; color: var(--foreground) !important; border-color: var(--border) !important;
+}
+.leaflet-control-zoom a:hover { background: var(--elevated) !important; color: var(--gold) !important; }
+.leaflet-control-attribution { background: rgba(0,0,0,0.55) !important; color: oklch(0.85 0.02 90) !important; }
+.leaflet-control-attribution a { color: var(--gold) !important; }

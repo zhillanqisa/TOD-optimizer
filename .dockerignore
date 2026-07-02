@@ -1,0 +1,10 @@
+# Keep the build context small and avoid copying host-specific artifacts.
+**/node_modules
+**/dist
+venv
+__pycache__
+*.pyc
+.git
+.gitignore
+.dockerignore
+DEPLOY.md
